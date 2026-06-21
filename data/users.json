@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "admin123",
+    "email": "admin@droply.com",
+    "tier": "free",
+    "createdAt": "2026-06-21T07:51:03.063Z"
+  },
+  {
+    "id": 2,
+    "username": "YXGAMER3041",
+    "password": "#2026#Aa",
+    "email": "yahia.taha.gamer@gmail.com",
+    "tier": "free",
+    "createdAt": "2026-06-21T08:11:58.442Z"
+  }
+]
